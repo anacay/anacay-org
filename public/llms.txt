@@ -1,0 +1,15 @@
+# Anacay.org
+
+> The non-commercial side of Anacay, started by Yadira Santos and Guillermo Martinez. It supports open communities where people learn from each other and share what they know. Nothing here is for sale.
+
+## Open work Anacay supports
+
+- [The Capacity Planning Practice](https://cpp.anacay.org/): an open, community-built body of knowledge for the people who plan the capacity behind digital services. Its own guide for AI assistants is at https://cpp.anacay.org/llms.txt
+
+## How Anacay supports it
+
+Anacay gives time, hosting and a home on the web. It doesn't get control over what each effort says, a place to sell, or anyone's data. It discloses its interest wherever that touches the work.
+
+## Contact
+
+cpp@anacay.org. The company is at https://anacay.com/
