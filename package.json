@@ -1,0 +1,13 @@
+{
+  "name": "anacay-org",
+  "private": true,
+  "description": "anacay.org: the non-commercial side of Anacay. Static files in public/, served by an assets-only Cloudflare Worker.",
+  "scripts": {
+    "upload": "wrangler versions upload",
+    "status": "wrangler deployments status",
+    "verify:live": "bash scripts/verify-live.sh"
+  },
+  "devDependencies": {
+    "wrangler": "4.173.1"
+  }
+}

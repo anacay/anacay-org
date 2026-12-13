@@ -1,4 +1,4 @@
-# Release record: anacay.org R1
+# Release record: anacay.org
 
 - **Date:** 2026-10-08
 - **What:** One static page at anacay.org listing the open, non-commercial work Anacay supports ("Built by people, for people"). Links to cpp.anacay.org and anacay.com.
