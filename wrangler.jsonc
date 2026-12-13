@@ -1,9 +1,13 @@
 // anacay.org: one static page listing the open work Anacay supports.
+// The Worker serves public/ only, with no script (assets-only).
+// Custom domains are declared here: anacay.org and www.anacay.org.
+// compatibility_date has no effect on an assets-only Worker (review E3); left as is.
 // Two-stage deploy, like the others: `wrangler versions upload`, then `wrangler versions deploy`.
 {
   "name": "anacay-org",
+  "account_id": "683ad867d8c06c5fefc81d9f8e99fca1",
   "compatibility_date": "2026-09-01",
-  "assets": { "directory": "./public" },
+  "assets": { "directory": "./public", "not_found_handling": "404-page" },
   "workers_dev": true,
   "observability": { "enabled": false },
   "routes": [{ "pattern": "anacay.org", "custom_domain": true }, { "pattern": "www.anacay.org", "custom_domain": true }]
