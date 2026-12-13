@@ -2,13 +2,15 @@
 // The Worker serves public/ only, with no script (assets-only).
 // Custom domains are declared here: anacay.org and www.anacay.org.
 // compatibility_date has no effect on an assets-only Worker (review E3); left as is.
+// workers.dev and preview URLs are both off in the dashboard; keep them off (review B5).
 // Two-stage deploy, like the others: `wrangler versions upload`, then `wrangler versions deploy`.
 {
   "name": "anacay-org",
   "account_id": "683ad867d8c06c5fefc81d9f8e99fca1",
   "compatibility_date": "2026-09-01",
   "assets": { "directory": "./public", "not_found_handling": "404-page" },
-  "workers_dev": true,
+  "workers_dev": false,
+  "preview_urls": false,
   "observability": { "enabled": false },
   "routes": [{ "pattern": "anacay.org", "custom_domain": true }, { "pattern": "www.anacay.org", "custom_domain": true }]
 }
