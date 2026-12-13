@@ -105,4 +105,4 @@ Handover review (2026-12-13), section D.
 
 ## Updating
 
-Edit `public/`, then `npx wrangler versions upload`, check the preview URL, `npx wrangler versions deploy`.
+Edit `public/`, then `npm run upload`, check locally with `npx wrangler dev`, `npx wrangler versions deploy <id>@100%`, purge the anacay.org cache in the dashboard, `npm run verify:live`, and append the release here. See README.md.

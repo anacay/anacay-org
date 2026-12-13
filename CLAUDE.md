@@ -18,7 +18,7 @@ Static site in `public/`, served by an assets-only Cloudflare Worker. See README
 ## Release steps
 
 1. Branch, edit `public/`, PR.
-2. `npm run upload`. Note the version ID and preview URL.
+2. `npm run upload`. Note the version ID.
 3. Check locally with `npx wrangler dev` (this Worker has no preview URLs or workers.dev address).
 4. `npx wrangler versions deploy <id>@100%`
 5. Purge the anacay.org cache in the dashboard.

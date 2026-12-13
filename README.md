@@ -18,7 +18,7 @@ No build step, no scripts, no tracking. An assets-only Cloudflare Worker (`anaca
 ## Change and ship
 
 1. `git checkout -b <branch>`, edit `public/`, open a PR.
-2. `npm install` (once), then `npm run upload`. Note the version ID and preview URL.
+2. `npm install` (once), then `npm run upload`. Note the version ID.
 3. Check locally with `npx wrangler dev` (this Worker has no preview URLs or workers.dev address).
 4. `npx wrangler versions deploy <id>@100%`
 5. Purge the anacay.org cache in the Cloudflare dashboard.
